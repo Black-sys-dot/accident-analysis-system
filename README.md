@@ -15,6 +15,15 @@ Pune accident-intelligence platform with:
 - voice-enabled assistant
 - deep-analysis workflow for generated charts and map layers
 
+## Project Team 👥
+
+| Roll No. | Name | Primary Project Role & Contributions |
+| :--- | :--- | :--- |
+| **124B1F048** | **Sarvam Tarapure** | **Project Lead, Backend & Cloud Deployment** (FastAPI, Railway/Vercel/Supabase deployment, live agent integration) |
+| **124B1F049** | **Swarit Naikade** | **Backend & Data Engineering** (API routes, analytics & clustering services, data pipeline) |
+| **124B1F137** | **Shatakshi Ayya** | **Frontend UI/UX & Responsive Design** (Page layouts, visual styling, accessibility & dashboard design) |
+| **124B1F140** | **Sailee Khambekar** | **Frontend Development & Interactive Flows** (Client-side interactions, map & deep-analysis views) |
+
 ## Architecture 🧩
 
 `Vercel Frontend -> Railway Backend -> Supabase (pune-accidents)`
